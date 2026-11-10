@@ -204,6 +204,5 @@ class WikiPageSync extends EntitySync implements LoggerAwareInterface {
 		} catch ( Throwable $e ) {
 			return Status::newFatal( $e->getMessage() );
 		}
-
 	}
 }
